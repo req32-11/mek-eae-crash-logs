@@ -1,0 +1,7 @@
+appliedenergistics2-26.1.15-beta.jar
+ExtendedAE-26.1-1.0.3-neoforge.jar
+Glodium-26.1-1.2-neoforge.jar
+guideme-26.1.17-beta.jar
+appliedenergistics2-26.1.15-beta.jar.disabled-15
+ExtendedAE-26.1-1.1.2-neoforge.jar.disabled-1.1.2
+Mekanism-26.1.2-10.8.6-NeoForge.jar.disabled
